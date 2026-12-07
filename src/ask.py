@@ -13,6 +13,7 @@ prompt = question + ' Reply ONLY as JSON like this: {"answer": "...", "confidenc
 response = client.models.generate_content(
     model="gemini-3.5-flash",
     contents=prompt,
+    
 )
 
 data = json.loads(response.text)
